@@ -1,0 +1,11 @@
+timestamp,level,event,user,ip
+2026-03-30 08:55:02,INFO,login_success,sam,10.0.0.15
+2026-03-30 09:01:10,WARN,login_failed,admin,192.168.1.50
+2026-03-30 09:01:18,WARN,login_failed,admin,192.168.1.50
+2026-03-30 09:01:30,WARN,login_failed,admin,192.168.1.50
+2026-03-30 09:01:41,WARN,login_failed,admin,192.168.1.50
+2026-03-30 09:01:56,WARN,login_failed,admin,192.168.1.50
+2026-03-30 09:03:11,INFO,login_success,john,10.0.0.20
+2026-03-30 09:05:22,WARN,login_failed,root,203.0.113.5
+2026-03-30 09:05:28,WARN,login_failed,root,203.0.113.5
+2026-03-30 09:05:35,WARN,login_failed,root,203.0.113.5

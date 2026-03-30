@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-03-30T19:45:29.446043+00:00",
+  "alert_count": 11,
+  "alerts": [
+    {
+      "type": "brute_force_suspected",
+      "severity": "high",
+      "ip": "192.168.1.50",
+      "details": "Detected 5 failed login attempts from a single IP."
+    },
+    {
+      "type": "brute_force_suspected",
+      "severity": "high",
+      "ip": "203.0.113.5",
+      "details": "Detected 3 failed login attempts from a single IP."
+    },
+    {
+      "type": "sensitive_path_access",
+      "severity": "medium",
+      "ip": "192.168.1.50",
+      "details": "Suspicious request to /admin returned status 403."
+    },
+    {
+      "type": "sensitive_path_access",
+      "severity": "medium",
+      "ip": "192.168.1.50",
+      "details": "Suspicious request to /.env returned status 404."
+    },
+    {
+      "type": "sensitive_path_access",
+      "severity": "medium",
+      "ip": "192.168.1.50",
+      "details": "Suspicious request to /wp-login.php returned status 404."
+    },
+    {
+      "type": "sensitive_path_access",
+      "severity": "medium",
+      "ip": "203.0.113.5",
+      "details": "Suspicious request to /admin returned status 403."
+    },
+    {
+      "type": "sensitive_path_access",
+      "severity": "medium",
+      "ip": "203.0.113.5",
+      "details": "Suspicious request to /backup.zip returned status 404."
+    },
+    {
+      "type": "request_spike",
+      "severity": "medium",
+      "ip": "192.168.1.50",
+      "details": "Detected an unusual spike of 7 web requests from one IP."
+    },
+    {
+      "type": "request_spike",
+      "severity": "medium",
+      "ip": "203.0.113.5",
+      "details": "Detected an unusual spike of 6 web requests from one IP."
+    },
+    {
+      "type": "anomalous_activity",
+      "severity": "high",
+      "ip": "192.168.1.50",
+      "details": "Anomaly score 31 exceeded threshold based on repeated failures and sensitive path access."
+    },
+    {
+      "type": "anomalous_activity",
+      "severity": "high",
+      "ip": "203.0.113.5",
+      "details": "Anomaly score 24 exceeded threshold based on repeated failures and sensitive path access."
+    }
+  ]
+}

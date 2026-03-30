@@ -1,0 +1,8 @@
+{
+  "total_auth_events": 10,
+  "failed_logins": 8,
+  "successful_logins": 2,
+  "total_web_requests": 15,
+  "unique_source_ips": 5,
+  "generated_alerts": 11
+}
