@@ -1,0 +1,8 @@
+path,request_count
+/login,8
+/admin,2
+/.env,1
+/backup.zip,1
+/home,1
+/products,1
+/wp-login.php,1

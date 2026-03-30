@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Security Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f7f9fc; color: #222; }
+    h1, h2 { color: #153b66; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .card { background: white; border-radius: 10px; padding: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .table { border-collapse: collapse; width: 100%; background: white; }
+    .table th, .table td { border: 1px solid #d7deea; padding: 8px; text-align: left; }
+    .table th { background: #eef4fb; }
+    img { max-width: 100%; background: white; padding: 10px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .section { margin-bottom: 30px; }
+    code { background: #eef4fb; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>AI-Driven Security Monitoring Dashboard</h1>
+  <p>This dashboard was generated from the sample authentication and web logs included in the project.</p>
+
+  <div class='grid'>
+    <div class='card'><h2>Total Auth Events</h2><p>10</p></div>
+    <div class='card'><h2>Failed Logins</h2><p>8</p></div>
+    <div class='card'><h2>Total Web Requests</h2><p>15</p></div>
+    <div class='card'><h2>Unique Source IPs</h2><p>5</p></div>
+    <div class='card'><h2>Generated Alerts</h2><p>11</p></div>
+  </div>
+
+  <div class='section'>
+    <h2>Charts</h2>
+    <p>Open the PNG files in the <code>dashboards/</code> folder if GitHub preview does not render them inline.</p>
+    <p><img src='failed_logins_by_ip.png' alt='Failed logins by IP chart'></p>
+    <p><img src='web_requests_by_ip.png' alt='Web requests by IP chart'></p>
+    <p><img src='top_paths.png' alt='Top requested paths chart'></p>
+  </div>
+
+  <div class='section'>
+    <h2>Failed Logins by IP</h2>
+    <table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>ip</th>
+      <th>failed_logins</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>192.168.1.50</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>203.0.113.5</td>
+      <td>3</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+  <div class='section'>
+    <h2>Web Requests by IP</h2>
+    <table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>ip</th>
+      <th>web_requests</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>192.168.1.50</td>
+      <td>7</td>
+    </tr>
+    <tr>
+      <td>203.0.113.5</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>10.0.0.21</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+  <div class='section'>
+    <h2>Top Requested Paths</h2>
+    <table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>path</th>
+      <th>request_count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>/login</td>
+      <td>8</td>
+    </tr>
+    <tr>
+      <td>/admin</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>/.env</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>/backup.zip</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>/home</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>/products</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>/wp-login.php</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+  <div class='section'>
+    <h2>HTTP Status Counts</h2>
+    <table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>status</th>
+      <th>count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>401</td>
+      <td>6</td>
+    </tr>
+    <tr>
+      <td>200</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>404</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>403</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+  <div class='section'>
+    <h2>Alert Severity Counts</h2>
+    <table class="dataframe table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>severity</th>
+      <th>count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>high</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>medium</td>
+      <td>7</td>
+    </tr>
+  </tbody>
+</table>
+  </div>
+</body>
+</html>
